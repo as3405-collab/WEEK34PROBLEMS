@@ -7,8 +7,13 @@ public class WEEK34PROBLEMS {
         int number = input.nextInt();
 
         if (number >= 1) {
-            long sum = (long) number * (number + 1) / 2;
-            System.out.println("The sum of " + number + " natural numbers is " + sum);
+            for (int i = 1; i <= number; i++) {
+                if (i % 2 == 0) {
+                    System.out.println(i + " is an Even number");
+                } else {
+                    System.out.println(i + " is an Odd number");
+                }
+            }
         } else {
             System.out.println("The number " + number + " is not a natural number");
         }
