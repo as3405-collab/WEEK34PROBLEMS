@@ -4,14 +4,13 @@ public class WEEK34PROBLEMS {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // Take user input for number
-        int number = input.nextInt();
+        int number1 = input.nextInt();
+        int number2 = input.nextInt();
+        int number3 = input.nextInt();
 
-        // Check if the number is divisible by 5 using modulus operator
-        boolean isDivisible = (number % 5 == 0);
+        boolean isSmallest = (number1 < number2) && (number1 < number3);
 
-        // Display the result
-        System.out.println("Is the number " + number + " divisible by 5? " + isDivisible);
+        System.out.println("Is the first number the smallest? " + isSmallest);
 
         input.close();
     }
